@@ -1,0 +1,17 @@
+Proprietary License
+
+Copyright (c) 2026 Project Site Publisher contributors.
+All rights reserved.
+
+This project is provided for internal handoff, evaluation, and project delivery
+unless a separate written agreement says otherwise.
+
+You may not copy, resell, sublicense, publish, or redistribute this project as a
+standalone product without permission from the project owner.
+
+Third-party projects and packages used by this project keep their own licenses.
+Before selling, publishing, or transferring a deliverable, review the license of
+each upstream dependency and template listed in docs/open-source/README.md and
+docs/open-source-integration.md.
+
+No warranty is provided.

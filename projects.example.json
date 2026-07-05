@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "root": "/absolute/path/to/first-project",
+      "style": "saas",
+      "modules": ["overview", "features", "roadmap"]
+    },
+    {
+      "root": "/absolute/path/to/second-project",
+      "style": "editorial",
+      "modules": ["overview", "screens", "handoff"]
+    }
+  ]
+}
